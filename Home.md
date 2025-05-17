@@ -14,7 +14,9 @@ Diese Anwendung soll es Benutzerinnen und Benutzern ermöglichen, ihre persönli
 5. API
 
 **Vereinbarungen zur Zusammenarbeit**
+
 Coding-Konventionen:
+
 Commit-Nachrichten-Stil:
 
 **Architekturentscheidungen**
